@@ -1,1 +1,1 @@
-![alt text](https://disk.yandex.ru/i/CX7iQV3YuADZVg)
+https://disk.yandex.ru/i/CX7iQV3YuADZVg
