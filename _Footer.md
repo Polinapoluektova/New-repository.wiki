@@ -1,1 +1,1 @@
-![Варианты использования](https://disk.yandex.ru/i/CX7iQV3YuADZVg)
+![alt text](https://disk.yandex.ru/i/CX7iQV3YuADZVg)
